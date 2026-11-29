@@ -16,7 +16,7 @@ h2{margin:.5rem 0}
 p{color:#d8d9dd}
 a{color:#dff2a5;text-underline-offset:.25em;overflow-wrap:anywhere}
 .dev{color:#a1a3aa;margin:0 0 .5rem}
-</style>
+html{scroll-behavior:smooth} h3{font-size:1.25rem;margin:2rem 0 1rem} .guide{padding:0;list-style:none;counter-reset:step;display:grid;gap:.65rem} .guide li{counter-increment:step;padding:1rem 1.15rem;background:#1b1d20;border:1px solid #34363c;border-radius:.75rem} .guide li strong::before{content:"0" counter(step) " / ";color:#dff2a5;font-variant-numeric:tabular-nums} .guide li p{margin:.45rem 0 0} .note{font-size:.875rem;color:#aeb0b7} .languages{margin-top:1.2rem;font-size:.9rem} a:focus-visible{outline:2px solid #dff2a5;outline-offset:4px}</style>
 </head>
 <body>
 <main>
@@ -27,23 +27,45 @@ a{color:#dff2a5;text-underline-offset:.25em;overflow-wrap:anywhere}
 <a href="/onetwofifty/">Support</a>
 <a href="mailto:eunseokthomas@gmail.com">eunseokthomas@gmail.com</a>
 </nav>
-<section lang="ko">
+<nav class="languages" aria-label="Languages"><a href="#ko">한국어</a><a href="#en">English</a><a href="#ja">日本語</a></nav>
+<section id="ko" lang="ko">
 <h2>개발자</h2>
 <p>안녕하세요. 한국의 종합일간지 동아일보의 사진기자 송은석입니다.</p>
 <p>취재 현장에서 느낀 불편함을 해결하기 위해 아이폰 카메라 앱 1/250을 직접 개발했습니다. 이 앱은 개인 개발 프로젝트입니다.</p>
 <p>앱 사용 문의와 오류 신고는 <a href="/onetwofifty/">지원 페이지</a> 또는 위 이메일로 보내 주세요.</p>
+<h3>1/250 사용 가이드</h3>
+<ol class="guide">
+<li><strong>촬영</strong><p>카메라 접근을 허용하고 촬영을 시작하세요. 기본 촬영에서는 빠른 셔터 속도를 우선하고 ISO를 자동으로 조절해 움직이는 피사체의 흔들림을 줄입니다. 필요에 따라 노출, 셔터 속도, 렌즈, 화이트밸런스를 조절할 수 있습니다.</p></li>
+<li><strong>빠른 편집</strong><p>촬영한 사진을 선택하고 필요한 보정과 자르기 작업을 한 뒤 저장하세요. 촬영부터 편집까지 한 앱에서 작업할 수 있습니다.</p></li>
+<li><strong>저장 및 공유</strong><p>편집한 사진을 저장하거나 공유 기능을 이용해 원하는 앱으로 보내세요. 사진은 12MP JPEG 형식을 기본으로 하며 HDR 처리를 사용하지 않습니다.</p></li>
+<li><strong>전문가 모드 · 캡션 및 FTP</strong><p>전문가 모드에서 사진에 캡션을 작성하고, 사용할 FTP 서버의 주소와 계정 정보를 설정하세요. 전송할 사진을 선택하고 FTP로 보내면 취재 현장에서 사진 송고까지 이어갈 수 있습니다. 전송이 완료됐는지 확인하세요.</p></li>
+</ol><p class="note">촬영음 및 일부 기능의 동작은 기기, iOS 버전, 사용 환경에 따라 달라질 수 있습니다.</p>
 </section>
-<section lang="en">
+<section id="en" lang="en">
 <h2>Developer</h2>
 <p>Hello, I'm Eunsuk Song, a photojournalist at The Dong-A Ilbo, a South Korean daily newspaper.</p>
 <p>I independently developed 1/250, an iPhone camera app designed to solve the everyday challenges I encounter in the field.</p>
 <p>For questions or bug reports, please visit the <a href="/onetwofifty/">support page</a> or email the address above.</p>
+<h3>How to use 1/250</h3>
+<ol class="guide">
+<li><strong>Capture</strong><p>Allow camera access and start shooting. The camera prioritizes fast shutter speeds and automatically adjusts ISO to help reduce motion blur. Adjust exposure, shutter speed, lens and white balance as needed.</p></li>
+<li><strong>Quick editing</strong><p>Select a photo, make adjustments or crop it, then save your edit. Capture and edit within the same app.</p></li>
+<li><strong>Save and share</strong><p>Save your edited photo or use the share function to send it to another app. Photos are captured as 12MP JPEGs by default, without HDR processing.</p></li>
+<li><strong>Professional mode · Captions and FTP</strong><p>In Professional mode, write a caption for your photo and configure your FTP server address and account credentials. Select the photos you want to send and transfer them via FTP. Check that the transfer has completed.</p></li>
+</ol><p class="note">Shutter sound and certain features may vary depending on the device, iOS version and operating environment.</p>
 </section>
-<section lang="ja">
+<section id="ja" lang="ja">
 <h2>開発者</h2>
 <p>こんにちは。韓国の総合日刊紙、東亜日報の写真記者、ソン・ウンソク（Eunsuk Song）です。</p>
 <p>取材現場で感じた不便を解消するため、iPhone向けカメラアプリ「1/250」を個人で開発しました。</p>
 <p>お問い合わせや不具合のご報告は、<a href="/onetwofifty/">サポートページ</a>または上記のメールアドレスまでお送りください。</p>
+<h3>1/250の使い方</h3>
+<ol class="guide">
+<li><strong>撮影</strong><p>カメラへのアクセスを許可して撮影を始めます。速いシャッタースピードを優先し、ISO感度を自動調整して被写体ブレを抑えます。必要に応じて露出、シャッタースピード、レンズ、ホワイトバランスを調整できます。</p></li>
+<li><strong>クイック編集</strong><p>撮影した写真を選択し、補正やトリミングを行って保存します。撮影から編集まで一つのアプリで作業できます。</p></li>
+<li><strong>保存・共有</strong><p>編集した写真を保存するか、共有機能で他のアプリに送ります。標準の撮影形式は12MPのJPEGで、HDR処理は行いません。</p></li>
+<li><strong>プロモード・キャプションとFTP送信</strong><p>プロモードで写真にキャプションを入力し、FTPサーバーのアドレスとアカウント情報を設定します。送信する写真を選択してFTPで転送し、転送完了を確認してください。</p></li>
+</ol><p class="note">シャッター音や一部機能の動作は、端末、iOSのバージョン、利用環境によって異なる場合があります。</p>
 </section>
 </main>
 </body>
