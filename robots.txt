@@ -1,0 +1,5 @@
+# Search crawler access for the 1250 project.
+User-agent: OAI-SearchBot
+Allow: /onetwofifty/
+
+Sitemap: https://photodonga.github.io/onetwofifty/sitemap.xml
