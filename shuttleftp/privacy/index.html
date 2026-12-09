@@ -26,60 +26,73 @@ hr{border:0;border-top:1px solid #42454c;margin:2.5rem 0}
 <h1>셔틀FTP 개인정보 처리방침</h1>
 <p class="meta">시행일: 2026년 12월 9일</p>
 
-<p>송은석(이하 "개발자")은 셔틀FTP(이하 "앱")를 제공하며, 「개인정보 보호법」 등 관련 법령을 준수하고 이용자의 개인정보를 보호하기 위해 아래와 같이 처리방침을 수립·공개합니다.</p>
+<p>송은석(이하 "개발자")은 셔틀FTP(이하 "앱")를 제공하며, 「개인정보 보호법」 등 관련 법령을 준수하고 이용자의 개인정보를 보호하기 위해 아래와 같이 처리방침을 수립·공개합니다. 앱은 카메라가 FTP로 보내는 JPEG 사진을 아이폰에서 받아 저장하는 수신 앱입니다.</p>
 
-<h2>1. 개인정보 수집 항목 및 방법</h2>
-<p>개발자는 회원가입을 받지 않으며, 이용자의 이름·연락처·이메일 등 개인정보를 직접 수집하거나 개발자의 서버로 전송하지 않습니다.</p>
+<h2>1. 개발자가 수집하는 정보</h2>
+<p>개발자는 회원가입을 받지 않으며, 이용자의 이름·연락처·이메일·사진 등 개인정보를 직접 수집하거나 개발자의 서버로 전송하지 않습니다. 앱 안에서 처리되는 아래 정보는 모두 이용자의 기기 안에만 있습니다.</p>
 <ul>
-<li>이용자가 입력한 FTP/SFTP 서버 주소, 포트, 아이디, 비밀번호, 접속한 서버의 파일 목록 및 파일 내용은 이용자의 기기 안에서만 처리됩니다. 비밀번호 등 접속 정보는 기기 내 보안 저장소(Keychain)에 저장되며 개발자에게 전송되지 않습니다.</li>
-<li>앱은 이용자가 지정한 서버와 직접 통신하며, 개발자는 해당 통신 내용을 볼 수 없습니다.</li>
+<li><strong>수신한 사진:</strong> 카메라가 같은 네트워크(아이폰 개인용 핫스팟 등)를 통해 보낸 JPEG는 앱 저장 공간에 보관되며, 이용자가 허용하면 아이폰 사진 보관함에도 저장됩니다. 사진은 개발자나 제3자에게 전송되지 않습니다.</li>
+<li><strong>FTP 계정:</strong> 이용자가 직접 정한 FTP 아이디와 비밀번호는 카메라가 앱에 접속할 때 확인하는 용도로만 쓰입니다. 비밀번호는 iOS Keychain에, 아이디는 기기 설정에 저장됩니다.</li>
+<li><strong>접속 기록:</strong> 연결 상태와 수신 목록, 진단 로그는 기기 안에만 저장됩니다. 개발자에게 자동으로 전송되지 않으며, 이용자가 직접 공유하기로 한 경우에만 외부로 나갑니다.</li>
 </ul>
 
-<h2>2. 광고 및 제3자 SDK를 통한 정보 처리</h2>
-<p>앱은 광고 게재를 위해 Google AdMob(Google LLC)을 사용합니다. AdMob은 광고 제공, 광고 성과 측정, 부정 사용 방지를 위해 다음 정보를 자동으로 수집할 수 있습니다.</p>
+<h2>2. 앱이 요청하는 권한</h2>
 <ul>
-<li>광고 식별자(IDFA, 이용자가 추적을 허용한 경우), 기기 정보(기기 모델, OS 버전, 언어 등), IP 주소 및 대략적인 위치</li>
-<li>광고 노출·클릭 등 앱 내 상호작용 정보, 충돌 및 성능 진단 정보</li>
+<li><strong>사진 보관함(추가 및 읽기):</strong> 받은 사진을 사진첩에 저장하고, 선택한 사진을 미리보기로 보여주기 위해 사용합니다. 일부 사진만 허용하는 선택도 가능합니다.</li>
+<li><strong>로컬 네트워크:</strong> 같은 Wi-Fi 또는 핫스팟에 연결된 카메라가 앱에 접속해 사진을 보내도록 하기 위해 사용합니다.</li>
 </ul>
-<p>이 정보는 <a href="https://policies.google.com/privacy">Google의 개인정보처리방침</a>에 따라 처리되며, 개발자는 이를 이용자 개인을 식별하는 용도로 사용하지 않습니다. 이용자는 iOS 설정 &gt; 개인정보 보호 및 보안 &gt; 추적에서 앱의 추적 허용을 언제든 끌 수 있으며, 추적을 허용하지 않으면 맞춤형이 아닌 광고가 표시됩니다.</p>
 
-<h2>3. 개인정보의 이용 목적</h2>
-<p>위 광고 관련 정보는 광고 제공 및 성과 측정, 서비스 안정성 개선을 위해서만 이용됩니다.</p>
+<h2>3. 1/250 앱으로 보내기</h2>
+<p>"1/250 송고" 기능을 쓰면 사진 자체가 아니라 같은 기기 사진 보관함의 사진 식별자만 기기 안에서 1/250 앱(같은 개발자)에 전달됩니다. 네트워크를 통해 전송되지 않습니다.</p>
 
-<h2>4. 보유 및 이용 기간, 파기</h2>
-<p>개발자는 이용자의 개인정보를 보유하지 않습니다. 앱 내에 저장된 서버 접속 정보와 설정은 앱을 삭제하면 기기에서 함께 삭제됩니다. 제3자(Google)가 보유하는 정보는 해당 사업자의 정책에 따릅니다.</p>
+<h2>4. 광고 및 제3자 SDK</h2>
+<p>무료 버전은 광고 게재를 위해 Google AdMob(Google LLC)을 사용합니다. AdMob은 광고 제공, 광고 성과 측정, 부정 사용 방지를 위해 IP 주소, 기기 정보, 대략적인 위치, 광고 상호작용 정보, 충돌·성능 진단 정보 등을 수집할 수 있으며, 이 정보는 <a href="https://policies.google.com/privacy">Google의 개인정보처리방침</a>에 따라 처리됩니다. 개발자는 이를 이용자 개인을 식별하는 용도로 사용하지 않습니다.</p>
+<ul>
+<li>앱은 Google의 동의 관리 도구(UMP)를 사용합니다. 법령상 필요한 지역에서는 광고 데이터 사용에 대한 동의 화면이 표시되며, 이후에도 앱 안에서 동의 설정을 바꿀 수 있습니다.</li>
+<li>앱은 iOS의 앱 추적 허용(ATT) 요청을 사용하지 않으며, 광고 식별자(IDFA)를 이용한 앱 간 추적을 하지 않습니다.</li>
+<li>수신 중인 사진이나 FTP 계정 정보는 광고 SDK에 전달되지 않습니다.</li>
+</ul>
 
-<h2>5. 개인정보의 제3자 제공 및 처리 위탁</h2>
-<p>개발자는 이용자의 개인정보를 제3자에게 판매하거나 제공하지 않습니다. 다만 2항의 광고 SDK는 앱 실행 중 기기에서 직접 정보를 수집할 수 있습니다.</p>
+<h2>5. 앱 내 구입</h2>
+<p>"광고 제거"는 한 번만 결제하는 앱 내 구입이며, 결제는 Apple이 처리합니다. 개발자는 이름, 카드 정보 등 결제 정보를 받지 않습니다. 앱은 구입 여부만 기기에서 확인합니다.</p>
 
-<h2>6. 이용자의 권리</h2>
-<p>이용자는 언제든지 (1) iOS 설정에서 추적 허용을 해제하고, (2) 기기의 광고 식별자를 재설정하며, (3) 앱을 삭제하여 기기 내 저장 정보를 모두 지울 수 있습니다. 개발자가 보유한 개인정보는 없으나, 관련 문의는 아래 연락처로 할 수 있습니다.</p>
+<h2>6. 이용 목적, 보유 및 파기</h2>
+<p>앱 안의 정보는 사진 수신·저장·공유, 연결 점검, 광고 표시를 위해서만 쓰입니다. 개발자는 이용자의 개인정보를 보유하지 않습니다. 앱을 삭제하면 앱 저장 공간과 Keychain의 FTP 계정 등 앱 내 정보가 기기에서 삭제됩니다. 사진 보관함에 저장된 사진은 이용자의 사진이므로 앱을 삭제해도 남으며, 사진 앱에서 직접 삭제할 수 있습니다. 제3자(Google)가 보유하는 정보는 해당 사업자의 정책을 따릅니다.</p>
 
-<h2>7. 아동의 개인정보</h2>
+<h2>7. 제3자 제공</h2>
+<p>개발자는 이용자의 개인정보를 제3자에게 판매하거나 제공하지 않습니다. 다만 4항의 광고 SDK는 앱 실행 중 기기에서 직접 정보를 수집할 수 있습니다.</p>
+
+<h2>8. 이용자의 권리</h2>
+<p>이용자는 언제든지 (1) iOS 설정에서 사진과 로컬 네트워크 권한을 변경하고, (2) 앱 안에서 광고 동의 설정을 바꾸며, (3) "광고 제거"로 광고를 끄고, (4) 앱을 삭제해 앱 내 정보를 모두 지울 수 있습니다. 관련 문의는 아래 연락처로 할 수 있습니다.</p>
+
+<h2>9. 아동의 개인정보</h2>
 <p>앱은 만 14세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 알면서 수집하지 않습니다.</p>
 
-<h2>8. 개인정보의 안전성 확보 조치</h2>
-<p>서버 접속 비밀번호는 iOS Keychain에 저장하며, 서버와의 통신은 이용자가 선택한 프로토콜(FTP, FTPS, SFTP)을 따릅니다. 평문 FTP는 암호화되지 않으므로 가능하면 SFTP 또는 FTPS 사용을 권장합니다.</p>
+<h2>10. 안전성 확보 조치와 주의사항</h2>
+<p>FTP 비밀번호는 iOS Keychain에 저장합니다. 다만 FTP는 아이디, 비밀번호, 사진을 암호화하지 않고 전송하므로 신뢰할 수 있는 개인 핫스팟 등에서만 사용하고, 다른 곳에서 쓰는 비밀번호는 쓰지 마세요. 공용 Wi-Fi나 인터넷에 노출하지 마세요.</p>
 
-<h2>9. 개인정보 보호책임자 및 문의처</h2>
+<h2>11. 개인정보 보호책임자 및 문의처</h2>
 <ul>
 <li>책임자: 송은석 (Eunsuk Song)</li>
 <li>이메일: <a href="mailto:eunseokthomas@gmail.com">eunseokthomas@gmail.com</a></li>
 </ul>
 
-<h2>10. 처리방침의 변경</h2>
+<h2>12. 처리방침의 변경</h2>
 <p>이 방침이 변경되면 이 페이지를 통해 시행일과 함께 공지합니다.</p>
 
 <hr>
 
 <h1>ShuttleFTP Privacy Policy</h1>
 <p class="meta">Effective: December 9, 2026</p>
-<p>ShuttleFTP is an FTP/FTPS/SFTP client for iPhone, developed by Eunsuk Song.</p>
+<p>ShuttleFTP is an iPhone app that receives JPEG photos sent by a camera over FTP. It is developed by Eunsuk Song.</p>
 <ul>
-<li><strong>No account, no developer server.</strong> The developer does not collect your name, email or other personal information. Server addresses, usernames, passwords and files you access stay on your device; passwords are stored in the iOS Keychain and are never sent to the developer.</li>
-<li><strong>Ads.</strong> The app shows ads from Google AdMob. AdMob may collect the advertising identifier (only if you allow tracking), device information, IP address, approximate location, ad interaction data, and crash/performance diagnostics, under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. You can turn off tracking at any time in iOS Settings &gt; Privacy &amp; Security &gt; Tracking.</li>
-<li><strong>Children.</strong> The app is not directed to children under 14, and we do not knowingly collect their data.</li>
-<li><strong>Retention.</strong> The developer holds no personal data. Deleting the app removes everything stored on your device.</li>
+<li><strong>No account, no developer server.</strong> The developer does not collect your name, email, photos or other personal information. Received photos, your FTP ID and password (the password is kept in the iOS Keychain), the received-photo list and diagnostic logs stay on your device.</li>
+<li><strong>Permissions.</strong> Photo Library access (to save received photos and show previews) and Local Network access (so your camera can connect to the app). The "Send to 1/250" feature only passes photo identifiers to the developer's 1/250 app on the same device; no photo data goes over the network.</li>
+<li><strong>Ads.</strong> The free version shows ads from Google AdMob, which may collect IP address, device information, approximate location, ad interaction data and crash/performance diagnostics under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. The app uses Google's consent tool (UMP) where required and lets you change your choice in the app. It does not use the App Tracking Transparency prompt or the advertising identifier (IDFA). Your photos and FTP account are never passed to the ad SDK.</li>
+<li><strong>In-app purchase.</strong> "Remove Ads" is a one-time purchase handled by Apple; the developer receives no payment details.</li>
+<li><strong>Security note.</strong> FTP is not encrypted. Use it only on a trusted personal hotspot and do not reuse an important password.</li>
+<li><strong>Children.</strong> The app is not directed to children under 14.</li>
+<li><strong>Retention.</strong> The developer holds no personal data. Deleting the app removes its stored data from your device; photos already saved to your Photo Library remain until you delete them.</li>
 <li><strong>Contact.</strong> <a href="mailto:eunseokthomas@gmail.com">eunseokthomas@gmail.com</a></li>
 </ul>
 </main>

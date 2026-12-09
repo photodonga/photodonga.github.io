@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>셔틀FTP · ShuttleFTP — iPhone FTP / SFTP 클라이언트</title>
-<meta name="description" content="셔틀FTP는 아이폰에서 FTP, FTPS, SFTP 서버에 접속해 파일을 관리하는 파일 전송 앱입니다.">
+<title>셔틀FTP · ShuttleFTP — 카메라 사진을 아이폰으로 받는 FTP 수신 앱</title>
+<meta name="description" content="셔틀FTP는 카메라가 FTP로 보내는 JPEG 사진을 아이폰으로 바로 받아 사진첩에 저장하는 앱입니다.">
 <link rel="canonical" href="https://photodonga.github.io/shuttleftp/">
 <style>
 *{box-sizing:border-box}
@@ -26,7 +26,7 @@ nav{display:flex;gap:1.25rem;flex-wrap:wrap;margin-top:1rem}
 <main>
 <p class="dev">송은석 · Eunsuk Song</p>
 <h1>셔틀FTP</h1>
-<p>아이폰에서 FTP, FTPS, SFTP 서버에 바로 접속해 파일을 올리고, 내려받고, 관리하는 파일 전송 앱입니다.</p>
+<p>카메라가 FTP로 보내는 JPEG 사진을 아이폰으로 바로 받아 사진첩에 저장하는 수신 앱입니다. 아이폰의 개인용 핫스팟에 카메라를 연결하고, 카메라의 FTP 전송 설정에 앱에 표시된 주소와 포트를 입력하면 됩니다.</p>
 <nav>
 <a href="privacy/">개인정보 처리방침</a>
 <a href="#support">지원 및 문의</a>
@@ -36,25 +36,27 @@ nav{display:flex;gap:1.25rem;flex-wrap:wrap;margin-top:1rem}
 <section id="features">
 <h2>주요 기능</h2>
 <ul>
-<li>여러 서버 접속 정보를 저장하고 빠르게 연결</li>
-<li>파일과 폴더 목록 보기, 업로드, 다운로드</li>
-<li>이름 변경, 삭제, 새 폴더 만들기</li>
-<li>기기의 파일 앱과 연동</li>
+<li>카메라에서 보낸 JPEG를 원본 그대로 수신하고 사진첩에 자동 저장</li>
+<li>수신 목록, 큰 미리보기, 원본 공유</li>
+<li>연결 상태 표시와 연결 점검(깨우기), 진단 로그</li>
+<li>FTP 아이디와 비밀번호를 직접 설정</li>
+<li>한 번 결제로 광고를 없애는 "광고 제거" 옵션</li>
 </ul>
+<p class="note">앱이 켜져 있는 동안에만 수신합니다. RAW 파일은 지원하지 않습니다. FTP는 암호화되지 않으므로 신뢰할 수 있는 개인 핫스팟에서만 사용하세요.</p>
 </section>
 
 <section id="privacy-summary">
 <h2>개인정보 보호</h2>
 <ul>
-<li>회원가입이 필요 없습니다.</li>
-<li>서버 주소와 비밀번호는 기기 안에만 저장되며 개발자에게 전송되지 않습니다.</li>
-<li>앱에는 Google AdMob 광고가 포함되어 있습니다. 자세한 내용은 <a href="privacy/">개인정보 처리방침</a>을 확인하세요.</li>
+<li>회원가입이 필요 없고, 개발자 서버로 사진이나 개인정보를 보내지 않습니다.</li>
+<li>받은 사진은 아이폰 안에만 저장됩니다.</li>
+<li>무료 버전에는 Google AdMob 광고가 포함되어 있습니다. 자세한 내용은 <a href="privacy/">개인정보 처리방침</a>을 확인하세요.</li>
 </ul>
 </section>
 
 <section id="support">
 <h2>지원 및 문의</h2>
-<p>사용 중 문제나 제안은 이메일로 보내 주세요. 기기 모델, iOS 버전, 접속하려는 프로토콜(FTP, FTPS, SFTP)을 함께 알려주시면 더 빨리 확인할 수 있습니다. 서버 비밀번호는 보내지 마세요.</p>
+<p>사용 중 문제나 제안은 이메일로 보내 주세요. 기기 모델, iOS 버전, 사용 중인 카메라 모델과 펌웨어, 앱 버전을 함께 알려주시면 더 빨리 확인할 수 있습니다. FTP 비밀번호는 보내지 마세요.</p>
 <p><a href="mailto:eunseokthomas@gmail.com">eunseokthomas@gmail.com</a></p>
 </section>
 
